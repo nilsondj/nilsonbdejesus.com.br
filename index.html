@@ -93,6 +93,7 @@
     .timeline li{grid-template-columns:1fr;gap:4px}
     .grid{grid-template-columns:1fr}
   }
+  #visitas b{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -265,7 +266,22 @@
     <p class="links"><a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener">LinkedIn</a> <a href="https://www.credly.com/users/nilson-baptista-de-jesus" target="_blank" rel="noopener">Credly</a></p>
   </div>
 </div>
-<footer>© <span id="y"></span> Nilson Baptista de Jesus · Jundiaí, SP · <a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener">LinkedIn</a></footer>
+<footer>© <span id="y"></span> Nilson Baptista de Jesus · Jundiaí, SP · <a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener">LinkedIn</a><span id="visitas" hidden> · <b></b> <i style="font-style:normal">visitas</i></span></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>
+/* Contador de visitantes (abacus.jasoncameron.dev, gratuito e sem conta). Conta uma visita por sessão do navegador. */
+(function(){
+  var el=document.getElementById('visitas'); if(!el||!window.fetch) return;
+  var url='https://abacus.jasoncameron.dev/', ns='nilsondj-sites', key='nilsonbdejesus.com.br', flag='visita-contada-'+key, seen=false;
+  try{seen=sessionStorage.getItem(flag)==='1';}catch(e){}
+  fetch(url+(seen?'get/':'hit/')+ns+'/'+key).then(function(r){if(!r.ok) throw r.status; return r.json();}).then(function(d){
+    if(typeof d.value!=='number') return;
+    try{sessionStorage.setItem(flag,'1');}catch(e){}
+    el.querySelector('b').textContent=d.value.toLocaleString('pt-BR');
+    el.querySelector('i').textContent=d.value===1?'visita':'visitas';
+    el.hidden=false;
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>
