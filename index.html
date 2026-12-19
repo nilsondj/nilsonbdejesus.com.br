@@ -46,6 +46,16 @@
   .contact h2{font-size:42px}
   .btn{display:inline-block;margin-top:26px;background:var(--ink);color:var(--paper);text-decoration:none;padding:15px 30px;border-radius:40px;font-size:16px}
   .btn:hover{background:var(--accent)}
+  .course{background:var(--ink);color:var(--paper);border-radius:14px;padding:44px;display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center}
+  .course h2{color:var(--paper)}
+  .course .tag{background:var(--accent);color:var(--paper)}
+  .course p{color:#d9d0c2}
+  .course ul{list-style:none;font-size:15.5px;color:#d9d0c2}
+  .course li{padding:8px 0;border-top:1px solid #3a342c}
+  .course li:first-child{border-top:none}
+  .course .btn{background:var(--accent);color:var(--paper)}
+  .course .btn:hover{background:var(--paper);color:var(--ink)}
+  @media (max-width:760px){.course{grid-template-columns:1fr;padding:30px}}
   footer{padding:30px 0;font-size:14px;color:var(--muted);text-align:center}
   @media (max-width:760px){
     .hero{grid-template-columns:1fr;padding:44px 0 56px}
@@ -63,6 +73,7 @@
       <a href="#sobre">Sobre</a>
       <a href="#formacao">Formação</a>
       <a href="#projetos">Projetos</a>
+      <a href="#curso">Curso grátis</a>
       <a href="#contato">Contato</a>
     </nav>
   </header>
@@ -109,6 +120,23 @@
       <div class="card"><span class="tag">React · Node.js</span><h3>Sistema de ponto de venda</h3><p>PDV com controle de acesso por perfil, estoque, recibos em PDF, painel de vendas e integração com WhatsApp.</p></div>
       <div class="card"><span class="tag">IA</span><h3>Extração de pedidos em PDF</h3><p>Aplicação que lê pedidos de compra em PDF, sem padrão fixo, e gera arquivos prontos para integrar ao ERP.</p></div>
       <div class="card"><span class="tag">JavaScript</span><h3>GP Memory</h3><p>Jogo educativo de cartas sobre gestão de projetos, ágil, ITIL e engenharia de software. <a href="https://gpmemory.criarsite.online" target="_blank" rel="noopener">Jogar</a></p></div>
+    </div>
+  </section>
+
+  <section id="curso">
+    <div class="course">
+      <div>
+        <span class="tag">Curso grátis</span>
+        <h2>Fábrica de Conteúdo com IA</h2>
+        <p>Aprenda, do zero, a montar uma fábrica de conteúdo que escolhe o tema, escreve o roteiro, narra com a sua voz e agenda os vídeos nas redes. São 24 aulas curtas, abertas no YouTube, para quem nunca usou inteligência artificial.</p>
+        <a class="btn" href="https://www.youtube.com/watch?v=q8m-6Fqor6s" target="_blank" rel="noopener">Começar pela Aula 1</a>
+      </div>
+      <ul>
+        <li>24 aulas em vídeo, de graça</li>
+        <li>Claude, HeyGen, Buffer, Google Drive e Gmail</li>
+        <li>Do primeiro tema ao vídeo publicado</li>
+        <li>Narração com a minha voz recriada por IA</li>
+      </ul>
     </div>
   </section>
 
