@@ -105,14 +105,38 @@
     .timeline li{grid-template-columns:1fr;gap:4px}
     .grid{grid-template-columns:1fr}
   }
-  .find h3.find-group{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin:30px 0 12px}
-  .find h3.find-group:first-of-type{margin-top:0}
-  .find ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .find li a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--ink)}
-  .find li a:hover{border-color:var(--accent)}
-  .find li strong{display:block;font-size:16px}
-  .find li span{display:block;font-size:14px;color:var(--muted)}
-  @media (max-width:760px){.find ul{grid-template-columns:1fr}}
+  .find{padding:72px 0 8px}
+  .find .eyebrow{margin-bottom:10px}
+  .brands{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .brand{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 22px 20px;position:relative;overflow:hidden}
+  .brand::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--accent);opacity:.55}
+  .brand h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:21px;line-height:1.2}
+  .brand>p{font-size:14px;color:var(--muted);margin:4px 0 16px}
+  .brand ul{list-style:none;display:grid;gap:8px}
+  .brand a{display:flex;align-items:center;gap:12px;padding:9px 12px 9px 9px;border-radius:10px;text-decoration:none;color:var(--ink);border:1px solid transparent;transition:background .15s,border-color .15s,transform .15s}
+  .brand a:hover{background:var(--accent-soft);border-color:var(--line);transform:translateX(3px)}
+  .brand .ico{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);transition:background .15s,color .15s}
+  .brand a:hover .ico{background:var(--accent);color:var(--paper)}
+  .brand .ico svg{width:20px;height:20px}
+  .brand .txt{min-width:0}
+  .brand .txt b{display:block;font-size:15.5px;font-weight:600;line-height:1.25}
+  .brand .txt small{display:block;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .brand-main{grid-row:span 3;background:var(--ink);border-color:var(--ink);color:var(--paper)}
+  .brand-main::before{opacity:1}
+  .brand-main>p{color:#bdb3a5}
+  .brand-main a{color:var(--paper)}
+  .brand-main a:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12)}
+  .brand-main .ico{background:rgba(255,255,255,.1);color:#f3c9b3}
+  .brand-main .txt small{color:#bdb3a5}
+  .brands{grid-template-columns:1.15fr 1fr 1fr;grid-auto-flow:dense}
+  .brand:not(.brand-main):nth-child(2){grid-column:span 2}
+  .brand:nth-child(2) ul{grid-template-columns:repeat(3,1fr)}
+  @media (max-width:900px){.brands{grid-template-columns:1fr 1fr}.brand-main{grid-row:auto;grid-column:1/-1}.brand-main ul{grid-template-columns:1fr 1fr}.brand:not(.brand-main):nth-child(2){grid-column:1/-1}}
+  @media (max-width:600px){.brands{grid-template-columns:1fr}.brand-main ul,.brand:nth-child(2) ul{grid-template-columns:1fr}}
+  .degrees{list-style:none;margin-top:8px;display:grid;gap:5px}
+  .degrees li{position:relative;padding-left:16px;color:var(--ink);font-size:15px;line-height:1.35}
+  .degrees li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .card-wide{grid-column:1/-1;border-color:var(--accent)}
   #visitas b{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
 </style>
 </head>
@@ -137,7 +161,7 @@
       <p class="lead">Sou Nilson Baptista de Jesus, gestor de TI e analista de sistemas em Jundiaí (SP). Lidero equipes de tecnologia, cuido de sistemas que não podem parar e gosto de ensinar o que aprendo.</p>
     </div>
     <div class="facts">
-      <div><strong>3</strong>formações: 2 graduações e 1 MBA</div>
+      <div><strong>3 formações</strong><ul class="degrees"><li>Bacharel em Sistemas de Informação</li><li>Licenciatura em Matemática</li><li>MBA em Engenharia de Software</li></ul></div>
       <div><strong>Clipper · ADVPL · xHarbour</strong>as linguagens do dia a dia, além de Java e IA</div>
     </div>
   </div>
@@ -149,7 +173,8 @@
       <div class="card"><span class="tag">Gestão</span><h3>Liderança de equipes</h3><p>Gestão de pessoas e de entregas em projetos de tecnologia de grande porte, com foco em qualidade e desenvolvimento do time.</p></div>
       <div class="card"><span class="tag">Sistemas</span><h3>Sustentação de sistemas críticos</h3><p>Análise e resolução de incidentes em ERPs, comércio eletrônico, integrações e emissão de documentos fiscais.</p></div>
       <div class="card"><span class="tag">Desenvolvimento</span><h3>Modernização e automação</h3><p>Migração de sistemas legados para plataformas web modernas e automação de processos com inteligência artificial.</p></div>
-      <div class="card"><span class="tag">Educação</span><h3>Ensino e conteúdo</h3><p>Licenciado em Matemática, produzo conteúdo para quem quer aprender tecnologia, inteligência artificial e matemática.</p><p class="links"><a href="https://www.youtube.com/channel/UCocQiMxCesNuYlYZJ5bFqAw" target="_blank" rel="noopener">Na Ponta do Lápis no YouTube</a> <a href="https://facebook.com/1497654066772028" target="_blank" rel="noopener">no Facebook</a> <a href="https://instagram.com/nbjsistemas" target="_blank" rel="noopener">Instagram @nbjsistemas</a></p></div>
+      <div class="card"><span class="tag">Educação</span><h3>Ensino e conteúdo</h3><p>Licenciado em Matemática, produzo conteúdo para quem quer aprender tecnologia, inteligência artificial e matemática.</p><p class="links"><a href="https://www.youtube.com/@napontadolapis_oficial" target="_blank" rel="noopener">Na Ponta do Lápis no YouTube</a> <a href="https://www.facebook.com/NaPontadoLapisoficial" target="_blank" rel="noopener">no Facebook</a> <a href="https://www.instagram.com/napontadolapis.matematica" target="_blank" rel="noopener">no Instagram</a></p></div>
+      <div class="card card-wide"><span class="tag">Trabalho voluntário</span><h3>Na Ponta do Lápis</h3><p>Como trabalho voluntário, mantenho as redes sociais do Na Ponta do Lápis, que ensina matemática para adultos.</p><p class="links"><a href="https://www.youtube.com/@napontadolapis_oficial" target="_blank" rel="noopener">YouTube</a> <a href="https://www.facebook.com/NaPontadoLapisoficial" target="_blank" rel="noopener">Facebook</a> <a href="https://www.instagram.com/napontadolapis.matematica" target="_blank" rel="noopener">Instagram</a></p></div>
     </div>
   </section>
 
@@ -295,36 +320,52 @@
     </div>
   </section>
 
-  <section id="links" class="find">
-    <h2>Onde me encontrar</h2>
-    <p class="sub">Meus sites, redes e perfis num só lugar.</p>
-    <h3 class="find-group">Sites</h3>
-    <ul>
-        <li><a href="https://sistemasfinanceiros.com.br" target="_blank" rel="noopener"><strong>Sistemas Financeiros</strong><span>sistemasfinanceiros.com.br · finanças pessoais</span></a></li>
-        <li><a href="https://gpmemory.criarsite.online" target="_blank" rel="noopener"><strong>GP Memory</strong><span>jogo de cartas sobre gestão de projetos</span></a></li>
-    </ul>
-    <h3 class="find-group">Redes sociais</h3>
-    <ul>
-        <li><a href="https://www.youtube.com/channel/UCocQiMxCesNuYlYZJ5bFqAw" target="_blank" rel="noopener"><strong>YouTube</strong><span>Na Ponta do Lápis</span></a></li>
-        <li><a href="https://facebook.com/1497654066772028" target="_blank" rel="noopener"><strong>Facebook</strong><span>Na Ponta do Lápis</span></a></li>
-        <li><a href="https://instagram.com/nbjsistemas" target="_blank" rel="noopener"><strong>Instagram</strong><span>@nbjsistemas</span></a></li>
-        <li><a href="https://www.tiktok.com/@nilsonbaptistadejesus" target="_blank" rel="noopener"><strong>TikTok</strong><span>@nilsonbaptistadejesus</span></a></li>
-        <li><a href="https://x.com/nbjsistemas" target="_blank" rel="noopener"><strong>X</strong><span>@nbjsistemas</span></a></li>
-        <li><a href="https://bsky.app/profile/nbjsistemas.bsky.social" target="_blank" rel="noopener"><strong>Bluesky</strong><span>@nbjsistemas.bsky.social</span></a></li>
-    </ul>
-    <h3 class="find-group">Perfis profissionais</h3>
-    <ul>
-        <li><a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener"><strong>LinkedIn</strong><span>nilson-b-jesus</span></a></li>
-        <li><a href="https://www.credly.com/users/nilson-baptista-de-jesus" target="_blank" rel="noopener"><strong>Credly</strong><span>certificados e selos</span></a></li>
-        <li><a href="https://github.com/nilsondj" target="_blank" rel="noopener"><strong>GitHub</strong><span>nilsondj</span></a></li>
-    </ul>
-  </section>
+  <div class="find" id="links">
+    <p class="eyebrow">Onde me encontrar</p>
+    <h2>Meus canais e perfis</h2>
+    <p class="sub">Escolha por onde quer acompanhar o meu trabalho.</p>
+    <div class="brands">
+      <div class="brand brand-main">
+        <h3>Nilson Baptista de Jesus</h3>
+        <p>Perfis pessoais e profissionais</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7.5V5.8c0-.7.5-1.3 1.2-1.3h3.6c.7 0 1.2.6 1.2 1.3v1.7M3 12.5h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>LinkedIn</b><small>nilson-b-jesus</small></span></a></li>
+          <li><a href="https://www.youtube.com/@nilsonbaptistadejesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="txt"><b>YouTube</b><small>@nilsonbaptistadejesus</small></span></a></li>
+          <li><a href="https://facebook.com/nilsonbaptistajesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>nilsonbaptistajesus</small></span></a></li>
+          <li><a href="https://www.tiktok.com/@nilsonbaptistadejesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 17.5V5.5l9-2v11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="14.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>TikTok</b><small>@nilsonbaptistadejesus</small></span></a></li>
+          <li><a href="https://www.credly.com/users/nilson-baptista-de-jesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.6 14l-1.6 7 5-2.6 5 2.6-1.6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span class="txt"><b>Credly</b><small>certificados e selos</small></span></a></li>
+        </ul>
+      </div>
+      <div class="brand">
+        <h3>Na Ponta do Lápis</h3>
+        <p>Matemática para adultos, do zero</p>
+        <ul>
+          <li><a href="https://www.youtube.com/@napontadolapis_oficial" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="txt"><b>YouTube</b><small>@napontadolapis_oficial</small></span></a></li>
+          <li><a href="https://www.facebook.com/NaPontadoLapisoficial" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>NaPontadoLapisoficial</small></span></a></li>
+          <li><a href="https://www.instagram.com/napontadolapis.matematica" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>Instagram</b><small>@napontadolapis.matematica</small></span></a></li>
+        </ul>
+      </div>
+      <div class="brand">
+        <h3>Nilsondj</h3>
+        <p>Reflexões e conteúdo com IA</p>
+        <ul>
+          <li><a href="https://www.facebook.com/profile.php?id=61597626599199" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>Nilsondj</small></span></a></li>
+        </ul>
+      </div>
+      <div class="brand">
+        <h3>NBJ Sistemas</h3>
+        <p>Tecnologia e sistemas</p>
+        <ul>
+          <li><a href="https://www.instagram.com/nbjsistemas" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>Instagram</b><small>@nbjsistemas</small></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
 
   <div class="contact" id="contato">
     <h2>Vamos conversar?</h2>
     <p class="sub">Convites para palestras, aulas, projetos ou só uma boa conversa sobre tecnologia.</p>
     <a class="btn" href="mailto:nbjsistemas@gmail.com">nbjsistemas@gmail.com</a>
-    <p class="links"><a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener">LinkedIn</a> <a href="https://www.credly.com/users/nilson-baptista-de-jesus" target="_blank" rel="noopener">Credly</a></p>
   </div>
 </div>
 <footer>© <span id="y"></span> Nilson Baptista de Jesus · Jundiaí, SP · <a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener">LinkedIn</a><span id="visitas" hidden> · <b></b> <i style="font-style:normal">visitas</i></span></footer>
