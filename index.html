@@ -121,7 +121,7 @@
   .brand .txt{min-width:0}
   .brand .txt b{display:block;font-size:15.5px;font-weight:600;line-height:1.25}
   .brand .txt small{display:block;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .brand-main{grid-row:span 3;background:var(--ink);border-color:var(--ink);color:var(--paper)}
+  .brand-main{background:var(--ink);border-color:var(--ink);color:var(--paper)}
   .brand-main::before{opacity:1}
   .brand-main>p{color:#bdb3a5}
   .brand-main a{color:var(--paper)}
@@ -129,10 +129,11 @@
   .brand-main .ico{background:rgba(255,255,255,.1);color:#f3c9b3}
   .brand-main .txt small{color:#bdb3a5}
   .brands{grid-template-columns:1.15fr 1fr 1fr;grid-auto-flow:dense}
-  .brand:not(.brand-main):nth-child(2){grid-column:span 2}
+  .brand:not(.brand-main){grid-column:span 2}
+  .brand-main{grid-row:span 2}
   .brand:nth-child(2) ul{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
   .brand li,.brand a{min-width:0}
-  @media (max-width:900px){.brands{grid-template-columns:1fr 1fr}.brand-main{grid-row:auto;grid-column:1/-1}.brand-main ul{grid-template-columns:1fr 1fr}.brand:not(.brand-main):nth-child(2){grid-column:1/-1}}
+  @media (max-width:900px){.brands{grid-template-columns:1fr 1fr}.brand-main{grid-row:auto;grid-column:1/-1}.brand-main ul{grid-template-columns:1fr 1fr}.brand:not(.brand-main){grid-column:1/-1}}
   @media (max-width:600px){.brands{grid-template-columns:1fr}.brand-main ul,.brand:nth-child(2) ul{grid-template-columns:1fr}}
   .degrees{list-style:none;margin-top:8px;display:grid;gap:5px}
   .degrees li{position:relative;padding-left:16px;color:var(--ink);font-size:15px;line-height:1.35}
@@ -333,6 +334,7 @@
           <li><a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7.5V5.8c0-.7.5-1.3 1.2-1.3h3.6c.7 0 1.2.6 1.2 1.3v1.7M3 12.5h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>LinkedIn</b><small>nilson-b-jesus</small></span></a></li>
           <li><a href="https://www.youtube.com/@nilsonbaptistadejesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="txt"><b>YouTube</b><small>@nilsonbaptistadejesus</small></span></a></li>
           <li><a href="https://facebook.com/nilsonbaptistajesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>nilsonbaptistajesus</small></span></a></li>
+        <li><a href="https://www.instagram.com/nbjsistemas" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>Instagram</b><small>@nbjsistemas</small></span></a></li>
           <li><a href="https://www.tiktok.com/@nilsonbaptistadejesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 17.5V5.5l9-2v11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="14.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>TikTok</b><small>@nilsonbaptistadejesus</small></span></a></li>
           <li><a href="https://www.credly.com/users/nilson-baptista-de-jesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.6 14l-1.6 7 5-2.6 5 2.6-1.6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span class="txt"><b>Credly</b><small>certificados e selos</small></span></a></li>
         </ul>
@@ -351,13 +353,6 @@
         <p>Reflexões e conteúdo com IA</p>
         <ul>
           <li><a href="https://www.facebook.com/profile.php?id=61597626599199" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>Nilsondj</small></span></a></li>
-        </ul>
-      </div>
-      <div class="brand">
-        <h3>NBJ Sistemas</h3>
-        <p>Tecnologia e sistemas</p>
-        <ul>
-          <li><a href="https://www.instagram.com/nbjsistemas" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>Instagram</b><small>@nbjsistemas</small></span></a></li>
         </ul>
       </div>
     </div>
