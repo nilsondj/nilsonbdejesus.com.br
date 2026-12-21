@@ -139,6 +139,9 @@
   .degrees li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
   .card-wide{grid-column:1/-1;border-color:var(--accent)}
   .brand[hidden]{display:none}
+  .brand-head{display:flex;align-items:center;gap:16px}
+  .brand-head .tag{margin-bottom:6px}
+  .brand-logo{flex:none;width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 3px var(--accent-soft)}
   #visitas b{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
 </style>
 </head>
@@ -340,8 +343,8 @@
         </ul>
       </div>
       <div class="brand">
-        <span class="tag">Trabalho voluntário</span>
-        <h3>Na Ponta do Lápis</h3>
+        <div class="brand-head"><img class="brand-logo" src="materiais/logo-na-ponta-do-lapis.png" alt="Logotipo do Na Ponta do Lápis" width="64" height="64"><div><span class="tag">Trabalho voluntário</span>
+        <h3>Na Ponta do Lápis</h3></div></div>
         <p>Mantenho as redes como voluntário · matemática para adultos</p>
         <ul>
           <li><a href="https://www.youtube.com/@napontadolapis_oficial" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="txt"><b>YouTube</b><small>@napontadolapis_oficial</small></span></a></li>
