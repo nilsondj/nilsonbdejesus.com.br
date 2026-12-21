@@ -130,7 +130,6 @@
   .brand-main .txt small{color:#bdb3a5}
   .brands{grid-template-columns:1.15fr 1fr 1fr;grid-auto-flow:dense}
   .brand:not(.brand-main){grid-column:span 2}
-  .brand-main{grid-row:span 2}
   .brand:nth-child(2) ul{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
   .brand li,.brand a{min-width:0}
   @media (max-width:900px){.brands{grid-template-columns:1fr 1fr}.brand-main{grid-row:auto;grid-column:1/-1}.brand-main ul{grid-template-columns:1fr 1fr}.brand:not(.brand-main){grid-column:1/-1}}
@@ -139,6 +138,7 @@
   .degrees li{position:relative;padding-left:16px;color:var(--ink);font-size:15px;line-height:1.35}
   .degrees li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
   .card-wide{grid-column:1/-1;border-color:var(--accent)}
+  .brand[hidden]{display:none}
   #visitas b{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
 </style>
 </head>
@@ -348,7 +348,7 @@
           <li><a href="https://www.instagram.com/napontadolapis.matematica" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>Instagram</b><small>@napontadolapis.matematica</small></span></a></li>
         </ul>
       </div>
-      <div class="brand">
+      <div class="brand" hidden>
         <h3>Nilsondj</h3>
         <p>Reflexões e conteúdo com IA</p>
         <ul>
