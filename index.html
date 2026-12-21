@@ -134,9 +134,10 @@
   .brand li,.brand a{min-width:0}
   @media (max-width:900px){.brands{grid-template-columns:1fr 1fr}.brand-main{grid-row:auto;grid-column:1/-1}.brand-main ul{grid-template-columns:1fr 1fr}.brand:not(.brand-main){grid-column:1/-1}}
   @media (max-width:600px){.brands{grid-template-columns:1fr}.brand-main ul,.brand:nth-child(2) ul{grid-template-columns:1fr}}
-  .degrees{list-style:none;margin-top:8px;display:grid;gap:5px}
-  .degrees li{position:relative;padding-left:16px;color:var(--ink);font-size:15px;line-height:1.35}
-  .degrees li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .degrees{list-style:none;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+  .degrees li{background:var(--accent-soft);color:var(--ink);font-size:13.5px;line-height:1.3;padding:5px 11px;border-radius:20px}
+  .facts .more{display:inline-block;margin-top:9px;font-size:13.5px;text-decoration:none}
+  .facts .more:hover{text-decoration:underline}
   .card-wide{grid-column:1/-1;border-color:var(--accent)}
   .brand[hidden]{display:none}
   .brand-head{display:flex;align-items:center;gap:16px}
@@ -166,7 +167,7 @@
       <p class="lead">Sou Nilson Baptista de Jesus, gestor de TI e analista de sistemas em Jundiaí (SP). Lidero equipes de tecnologia, cuido de sistemas que não podem parar e gosto de ensinar o que aprendo.</p>
     </div>
     <div class="facts">
-      <div><strong>3 formações</strong><ul class="degrees"><li>Bacharel em Sistemas de Informação</li><li>Licenciatura em Matemática</li><li>MBA em Engenharia de Software</li></ul></div>
+      <div><strong>3 formações</strong><ul class="degrees"><li>Bacharel em Sistemas de Informação</li><li>Licenciatura em Matemática</li><li>MBA em Engenharia de Software</li></ul><a class="more" href="#formacao">Instituições e certificações →</a></div>
       <div><strong>Clipper · ADVPL · xHarbour</strong>as linguagens do dia a dia, além de Java e IA</div>
     </div>
   </div>
