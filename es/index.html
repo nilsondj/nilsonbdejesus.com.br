@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nilson Baptista de Jesus · Tecnología, gestión y educación</title>
+<meta name="description" content="Nilson Baptista de Jesus: gerente de TI y analista de sistemas. Formación, certificaciones, proyectos y contacto.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Nilson Baptista de Jesus">
+<meta property="og:title" content="Nilson Baptista de Jesus · Tecnología, gestión y educación">
+<meta property="og:description" content="Gerente de TI y analista de sistemas en Jundiaí (São Paulo, Brasil). Formación, certificaciones, proyectos y contacto.">
+<meta property="og:url" content="https://nilsonbdejesus.com.br/es/">
+<meta property="og:image" content="https://nilsonbdejesus.com.br/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nilson Baptista de Jesus · Gerente de TI y analista de sistemas · Jundiaí, SP, Brasil">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --paper:#f6f1e8; --ink:#1d1a16; --muted:#6b6257; --line:#ddd3c3;
+    --accent:#b4502b; --accent-soft:#f0dccf; --card:#fffdf8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px}
+  header.top{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+  .mark{font-family:Georgia,"Times New Roman",serif;font-size:20px;letter-spacing:.5px;text-decoration:none;color:var(--ink)}
+  .mark b{color:var(--accent);font-weight:normal}
+  nav a{margin-left:22px;font-size:15px;color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--accent)}
+  .hero{padding:70px 0 80px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:end}
+  .eyebrow{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:clamp(40px,6vw,64px);line-height:1.08;letter-spacing:-1px}
+  h1 em{color:var(--accent)}
+  .lead{margin-top:24px;font-size:19px;color:#3a342c;max-width:560px}
+  .facts{border-left:2px solid var(--accent);padding-left:22px;font-size:15px;color:var(--muted)}
+  .facts strong{display:block;color:var(--ink);font-size:30px;font-family:Georgia,serif;font-weight:normal;line-height:1.1}
+  .facts div+div{margin-top:18px}
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:34px;margin-bottom:10px}
+  .sub{color:var(--muted);margin-bottom:36px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{color:#4a433a;font-size:15.5px}
+  .tag{display:inline-block;font-size:12px;letter-spacing:1px;text-transform:uppercase;background:var(--accent-soft);color:var(--accent);padding:3px 9px;border-radius:20px;margin-bottom:12px}
+  .timeline{list-style:none}
+  .timeline li{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line)}
+  .timeline li:first-child{border-top:none}
+  .year{font-family:Georgia,serif;font-size:22px;color:var(--accent)}
+  .timeline h3{font-size:18px}
+  .timeline p{color:var(--muted);font-size:15.5px}
+  .contact{text-align:center;padding:90px 0}
+  .contact h2{font-size:42px}
+  .btn{display:inline-block;margin-top:26px;background:var(--ink);color:var(--paper);text-decoration:none;padding:15px 30px;border-radius:40px;font-size:16px}
+  .btn:hover{background:var(--accent)}
+  .course{background:var(--ink);color:var(--paper);border-radius:14px;padding:44px;display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center}
+  .course h2{color:var(--paper)}
+  .course .tag{background:var(--accent);color:var(--paper)}
+  .course p{color:#d9d0c2}
+  .course ul{list-style:none;font-size:15.5px;color:#d9d0c2}
+  .course li{padding:8px 0;border-top:1px solid #3a342c}
+  .course li:first-child{border-top:none}
+  .course .btn{background:var(--accent);color:var(--paper)}
+  .course .btn:hover{background:var(--paper);color:var(--ink)}
+  @media (max-width:760px){.course{grid-template-columns:1fr;padding:30px}}
+  .downloads{margin-top:40px}
+  .downloads-title{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:26px;margin-bottom:8px}
+  .downloads .sub{margin-bottom:20px}
+  .downloads ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .downloads li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .downloads li:first-child{grid-column:1/-1;border-color:var(--accent)}
+  .downloads h3{font-size:17px;margin-bottom:2px}
+  .downloads p{color:#4a433a;font-size:15px}
+  .downloads .meta{font-size:13px;color:var(--muted)}
+  .downloads a{flex:none;background:var(--ink);color:var(--paper);text-decoration:none;padding:9px 18px;border-radius:30px;font-size:14px}
+  .downloads a:hover{background:var(--accent)}
+  @media (max-width:760px){.downloads ul{grid-template-columns:1fr}}
+  .badges{margin-top:48px}
+  .badges-title{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:26px;margin-bottom:8px}
+  .badges .sub{margin-bottom:24px}
+  .byear{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:16px 0;border-top:1px solid var(--line)}
+  .byear ul{list-style:none;columns:2;column-gap:28px}
+  .byear li{break-inside:avoid;padding:4px 0;font-size:15px;line-height:1.45}
+  .byear li a{color:var(--ink);text-decoration:none}
+  .byear li a:hover{color:var(--accent);text-decoration:underline}
+  .byear .iss{display:block;font-size:13px;color:var(--muted)}
+  .byear .exp{font-size:13px;color:var(--muted)}
+  @media (max-width:760px){.byear{grid-template-columns:1fr;gap:4px}.byear ul{columns:1}}
+  .links{margin-top:14px;font-size:15px}
+  .links a{margin-right:14px;white-space:nowrap}
+  .contact .links{margin-top:22px}
+  .contact .links a{margin:0 9px}
+  footer a{color:var(--muted)}
+  footer{padding:30px 0;font-size:14px;color:var(--muted);text-align:center}
+  @media (max-width:760px){
+    .hero{grid-template-columns:1fr;padding:44px 0 56px}
+    nav{display:none}
+    .timeline li{grid-template-columns:1fr;gap:4px}
+    .grid{grid-template-columns:1fr}
+  }
+  .find{padding:72px 0 8px}
+  .find .eyebrow{margin-bottom:10px}
+  .brands{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .brand{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 22px 20px;position:relative;overflow:hidden}
+  .brand::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--accent);opacity:.55}
+  .brand h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:21px;line-height:1.2}
+  .brand>p{font-size:14px;color:var(--muted);margin:4px 0 16px}
+  .brand ul{list-style:none;display:grid;gap:8px}
+  .brand a{display:flex;align-items:center;gap:12px;padding:9px 12px 9px 9px;border-radius:10px;text-decoration:none;color:var(--ink);border:1px solid transparent;transition:background .15s,border-color .15s,transform .15s}
+  .brand a:hover{background:var(--accent-soft);border-color:var(--line);transform:translateX(3px)}
+  .brand .ico{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);transition:background .15s,color .15s}
+  .brand a:hover .ico{background:var(--accent);color:var(--paper)}
+  .brand .ico svg{width:20px;height:20px}
+  .brand .txt{min-width:0}
+  .brand .txt b{display:block;font-size:15.5px;font-weight:600;line-height:1.25}
+  .brand .txt small{display:block;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .brand-main{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+  .brand-main::before{opacity:1}
+  .brand-main>p{color:#bdb3a5}
+  .brand-main a{color:var(--paper)}
+  .brand-main a:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12)}
+  .brand-main .ico{background:rgba(255,255,255,.1);color:#f3c9b3}
+  .brand-main .txt small{color:#bdb3a5}
+  .brands{grid-template-columns:1.15fr 1fr 1fr;grid-auto-flow:dense}
+  .brand:not(.brand-main){grid-column:span 2}
+  .brand:nth-child(2) ul{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+  .brand li,.brand a{min-width:0}
+  @media (max-width:900px){.brands{grid-template-columns:1fr 1fr}.brand-main{grid-row:auto;grid-column:1/-1}.brand-main ul{grid-template-columns:1fr 1fr}.brand:not(.brand-main){grid-column:1/-1}}
+  @media (max-width:600px){.brands{grid-template-columns:1fr}.brand-main ul,.brand:nth-child(2) ul{grid-template-columns:1fr}}
+  .degrees{list-style:none;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+  .degrees li{background:var(--accent-soft);color:var(--ink);font-size:13.5px;line-height:1.3;padding:5px 11px;border-radius:20px}
+  .facts .more{display:inline-block;margin-top:9px;font-size:13.5px;text-decoration:none}
+  .facts .more:hover{text-decoration:underline}
+  .card-wide{grid-column:1/-1;border-color:var(--accent)}
+  .brand[hidden]{display:none}
+  .brand-head{display:flex;align-items:center;gap:16px}
+  .brand-head .tag{margin-bottom:6px}
+  .brand-logo{flex:none;width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 3px var(--accent-soft)}
+  #visitas b{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+</style>
+<link rel="canonical" href="https://nilsonbdejesus.com.br/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://nilsonbdejesus.com.br/">
+<link rel="alternate" hreflang="en" href="https://nilsonbdejesus.com.br/en/">
+<link rel="alternate" hreflang="es" href="https://nilsonbdejesus.com.br/es/">
+<link rel="alternate" hreflang="x-default" href="https://nilsonbdejesus.com.br/">
+<style>
+.langbar{font:600 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#1d1a16;color:#f6f1e8}
+.langbar ul{list-style:none;margin:0 auto;padding:5px 20px;max-width:980px;display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px}
+.langbar li{margin:0;padding:0}
+.langbar a{display:inline-block;padding:7px 11px;border-radius:999px;color:inherit;text-decoration:none;opacity:.88}
+.langbar a:hover,.langbar a:focus-visible{opacity:1;text-decoration:underline}
+.langbar a[aria-current]{background:#b4502b;color:#ffffff;opacity:1;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="langbar" role="navigation" aria-label="Idioma"><ul><li><a href="/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" aria-current="page">Español</a></li></ul></div>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#">Nilson <b>B. de Jesus</b></a>
+    <nav>
+      <a href="#sobre">Sobre mí</a>
+      <a href="#formacao">Formación</a>
+      <a href="#projetos">Proyectos</a>
+      <a href="#curso">Curso gratis</a>
+      <a href="#links">Links</a>
+      <a href="#contato">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Tecnología · Gestión · Educación</p>
+      <h1>Tecnología que resuelve <em>problemas reales</em> de personas reales.</h1>
+      <p class="lead">Soy Nilson Baptista de Jesus, gerente de TI y analista de sistemas en Jundiaí (São Paulo, Brasil). Lidero equipos de tecnología, cuido sistemas que no pueden detenerse y me gusta enseñar lo que aprendo.</p>
+    </div>
+    <div class="facts">
+      <div><strong>3 titulaciones</strong><ul class="degrees"><li>Licenciatura en Sistemas de Información</li><li>Profesorado en Matemáticas</li><li>MBA en Ingeniería de Software</li></ul><a class="more" href="#formacao">Instituciones y certificaciones →</a></div>
+      <div><strong>Clipper · ADVPL · xHarbour</strong>los lenguajes del día a día, además de Java e IA</div>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <h2>Sobre mí</h2>
+    <p class="sub">Lo que hago hoy.</p>
+    <div class="grid">
+      <div class="card"><span class="tag">Gestión</span><h3>Liderazgo de equipos</h3><p>Gestión de personas y de entregas en proyectos de tecnología de gran escala, con foco en la calidad y el desarrollo del equipo.</p></div>
+      <div class="card"><span class="tag">Sistemas</span><h3>Soporte de sistemas críticos</h3><p>Análisis y resolución de incidentes en ERP, comercio electrónico, integraciones y emisión de documentos fiscales.</p></div>
+      <div class="card"><span class="tag">Desarrollo</span><h3>Modernización y automatización</h3><p>Migración de sistemas heredados a plataformas web modernas y automatización de procesos con inteligencia artificial.</p></div>
+      <div class="card"><span class="tag">Educación</span><h3>Enseñanza y contenido</h3><p>Profesor de Matemáticas de formación, produzco contenido para quienes quieren aprender tecnología, inteligencia artificial y matemáticas (en portugués).</p><p class="links"><a href="https://www.youtube.com/@napontadolapis_oficial" target="_blank" rel="noopener">Na Ponta do Lápis en YouTube</a> <a href="https://www.facebook.com/NaPontadoLapisoficial" target="_blank" rel="noopener">en Facebook</a> <a href="https://www.instagram.com/napontadolapis.matematica" target="_blank" rel="noopener">en Instagram</a></p></div>
+      <div class="card card-wide"><span class="tag">Trabajo voluntario</span><h3>Na Ponta do Lápis</h3><p>Como trabajo voluntario, mantengo las redes sociales de Na Ponta do Lápis, que enseña matemáticas a adultos.</p><p class="links"><a href="https://www.youtube.com/@napontadolapis_oficial" target="_blank" rel="noopener">YouTube</a> <a href="https://www.facebook.com/NaPontadoLapisoficial" target="_blank" rel="noopener">Facebook</a> <a href="https://www.instagram.com/napontadolapis.matematica" target="_blank" rel="noopener">Instagram</a></p></div>
+    </div>
+  </section>
+
+  <section id="formacao">
+    <h2>Formación y certificaciones</h2>
+    <p class="sub">Estudio continuo, siempre.</p>
+    <ul class="timeline">
+      <li><span class="year">2026</span><div><h3>MBA en Ingeniería de Software</h3><p>Universidade Tecnológica Federal do Paraná (UTFPR)</p></div></li>
+      <li><span class="year">2024</span><div><h3>Microsoft Azure AI Fundamentals</h3><p>Certificación de Microsoft en fundamentos de inteligencia artificial en Azure</p></div></li>
+      <li><span class="year">Prof.</span><div><h3>Profesorado en Matemáticas</h3><p>Centro Universitário Cidade Verde (Unicive)</p></div></li>
+      <li><span class="year">2008</span><div><h3>Licenciatura en Sistemas de Información</h3><p>Faculdades Integradas Campos Salles</p></div></li>
+    </ul>
+  <div class="badges" id="credly">
+    <h3 class="badges-title">Insignias y certificados en Credly</h3>
+    <p class="sub">66 insignias verificadas, emitidas por IBM, Google Cloud, Microsoft, PMI y O'Reilly. Cada una abre su verificación en Credly. <a href="https://www.credly.com/users/nilson-baptista-de-jesus" target="_blank" rel="noopener">Ver el perfil completo en Credly</a></p>
+    <div class="byear"><span class="year">2026</span><ul>
+      <li><a href="https://www.credly.com/badges/3e6c4dee-c5ba-423d-a5d0-4605063872e3" target="_blank" rel="noopener">Build with Gemini</a> <span class="iss">Google Cloud</span></li>
+      <li><a href="https://www.credly.com/badges/bcd22036-cc8f-4a32-80cf-0312dc4c1eb6" target="_blank" rel="noopener">Retail Industry Jumpstart</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/5696069c-bf96-4669-a286-b3989ad7954d" target="_blank" rel="noopener">IBM Generative &amp; Agentic AI Developer</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/dd414689-e14c-4f85-ba07-e86ebe5aa725" target="_blank" rel="noopener">watsonx Orchestrate Technical Sales Intermediate</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/dba6354d-2dd3-42c3-8e44-d6d751cc890a" target="_blank" rel="noopener">IBM Bob Intermediate</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/880b05ac-8dd7-453d-bbf6-bcc3e183c6c8" target="_blank" rel="noopener">License to Lead - First-Line Manager</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/a5166da9-7cdc-43b0-bf41-a77743b9482c" target="_blank" rel="noopener">AI+ Content Creator with watsonx Workshop Foundational</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/84b1659e-ab4d-4f27-8003-02b88bf0b4bd" target="_blank" rel="noopener">IBM Bob Sales Foundation</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/1cea213a-13e7-44d5-ae85-bfb3e7bd132c" target="_blank" rel="noopener">Career Management Essentials</a> <span class="iss">IBM SkillsBuild</span></li>
+      <li><a href="https://www.credly.com/badges/d35b19d8-6d0f-4fc6-94e3-874b6d26853a" target="_blank" rel="noopener">Practical Introduction to Quantum-Safe Cryptography</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2025</span><ul>
+      <li><a href="https://www.credly.com/badges/a5b9f445-d929-4217-84a7-51a8e25bef5e" target="_blank" rel="noopener">IBM watsonx Orchestrate Build an AI Assistant</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/60636e97-fcd0-4828-883a-461c34baff18" target="_blank" rel="noopener">watsonx.ai Generative AI Tools Sales Foundation</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/de67c902-e6ca-4f4d-a9d7-453d160e3310" target="_blank" rel="noopener">watsonx Assistant Sales Foundation</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/3438756d-d180-4c6c-80e8-55e137d2ccc4" target="_blank" rel="noopener">Architectural Thinking</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/f905c0f6-c32a-43d6-8c9d-6576640129f2" target="_blank" rel="noopener">IBM Delivery Central Platform Foundations</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2024</span><ul>
+      <li><a href="https://www.credly.com/badges/36ae9439-9355-4c0e-9bca-dd7d9e23df74" target="_blank" rel="noopener">Power Skills - Communication, Presentation, Collaboration, and Problem Solving</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/cec58755-647f-4041-8986-28cb1c6aa117" target="_blank" rel="noopener">Intro to Ansible</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/efc88e4e-402d-4c48-babc-10b00a84713c" target="_blank" rel="noopener">K8s &amp; Docker Masterclass</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/2e1f81d0-ab5c-4c19-aad7-c50234e32851" target="_blank" rel="noopener">IBM Agile Advocate</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/6856dc2a-9e38-4b86-86b1-ac3e1568d7e8" target="_blank" rel="noopener">Open Source Origin Stories: Adventures in Hybrid Cloud, AI Ethics, and Open Source Technologies</a> <span class="iss">IBM SkillsBuild</span></li>
+      <li><a href="https://www.credly.com/badges/2b34d324-85ce-4c73-a667-db95fd16d4fd" target="_blank" rel="noopener">Best Practices for Building Container Images</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/3ef59354-2be6-4372-906a-5e860b74c440" target="_blank" rel="noopener">Achieve New Heights with Microsoft Gen AI, Copilot Mega Event—Participant</a> <span class="iss">Microsoft</span></li>
+      <li><a href="https://www.credly.com/badges/7d0efa74-534d-43b8-8497-ef5796500b5a" target="_blank" rel="noopener">Fundamentos de Gerenciamento Ágil de Projetos</a> <span class="iss">Project Management Institute</span></li>
+      <li><a href="https://www.credly.com/badges/8ee2d1e0-9a97-454a-a2ce-3bfee4b4e70c" target="_blank" rel="noopener">Fundamentos do Gerenciamento de Projetos Predictive</a> <span class="iss">Project Management Institute</span></li>
+      <li><a href="https://www.credly.com/badges/9e217e49-f41a-495d-a925-c9f496ca9061" target="_blank" rel="noopener">IBM Generative &amp; Agentic AI Foundation</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/f05e594f-30f7-4931-a81a-227de3faf766" target="_blank" rel="noopener">Learn Git in 3 Hrs</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/10e2e5d6-e226-4aa3-b5fc-b8537cc3030b" target="_blank" rel="noopener">UML Fundamentals</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/3cb79196-ca45-49e0-91de-c3597d0a6c25" target="_blank" rel="noopener">Generative AI Overview for Project Managers</a> <span class="iss">Project Management Institute</span></li>
+      <li><a href="https://www.credly.com/badges/8e6d1a10-c6a7-4a2e-bc9d-26dfd8abc4a0" target="_blank" rel="noopener">Java Essentials</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/50a246fd-5154-4ff3-bf70-daecc9360470" target="_blank" rel="noopener">Web Content w/ XHTML &amp; CSS</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/6ec08207-2b9e-46ef-8b1e-0d6cf9809878" target="_blank" rel="noopener">HTML5</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/93a53ab5-383a-4e66-9644-a6559d192820" target="_blank" rel="noopener">Docker Essentials: A Developer Introduction</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/8aabd4f3-e381-491f-b0f1-f20bb6d7b0fa" target="_blank" rel="noopener">Terraform Fundamentals</a> <span class="iss">O&#x27;Reilly Media</span></li>
+      <li><a href="https://www.credly.com/badges/8aef20c5-5a04-46a7-b3a1-92deaf24f748" target="_blank" rel="noopener">Data Science Tools</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/6afb8c21-f0fe-408a-a573-cf4a1a1b890a" target="_blank" rel="noopener">IBM watsonx.ai Technical Essentials</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/4e8447f6-7d7c-48c3-a124-c421c6ca7c44" target="_blank" rel="noopener">IBM watsonx.data Technical Essentials</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/d99c0df6-ed61-4865-92d9-f763eb217a8e" target="_blank" rel="noopener">Containers &amp; Kubernetes Essentials</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/c17987a0-40f6-4527-acea-21f3f46ce209" target="_blank" rel="noopener">Method Essential</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/17b2e3cd-6ba0-408c-8657-b8c72f53fc08" target="_blank" rel="noopener">Advancing Accessibility</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/68505531-e746-4ec4-8526-63bec347fc69" target="_blank" rel="noopener">Building Cloud-Native and Multicloud Applications</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/cc9a4023-117f-4d14-b0fd-91078c4c38ca" target="_blank" rel="noopener">Data Science Foundations - Level 1</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/acbe5e41-887f-4412-ada5-16e6a6fb6ee8" target="_blank" rel="noopener">Accessibility Foundations</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/0a837899-5316-4cd9-82df-5781c334db79" target="_blank" rel="noopener">watsonx.data Sales Foundation</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/e28eff87-9e59-43ae-9747-e301b6d35b23" target="_blank" rel="noopener">IBM Quantum Conversations</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/033ea971-6724-4fdc-9004-659c8f39ce57" target="_blank" rel="noopener">IBM Developer Jumpstart - Explorer</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/0f7c41b2-43f5-48e1-a035-6cecf7a46e6d" target="_blank" rel="noopener">Trustworthy AI and AI Ethics</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/60cacaa2-f22b-44bf-a17d-4336045aa347" target="_blank" rel="noopener">IBM Consulting Way Habits - Foundational</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/5a45b959-cf34-403b-8103-499b635a2317" target="_blank" rel="noopener">IBM Growth Behaviors</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/5ee970fd-897c-4d76-a91c-9318634d8c82" target="_blank" rel="noopener">watsonx.ai Sales Foundation</a> <span class="iss">IBM</span> <span class="exp">(vencida)</span></li>
+      <li><a href="https://www.credly.com/badges/d29f0091-b217-4cfd-9b25-5bba79903b97" target="_blank" rel="noopener">Leadership Essentials for the Aspiring Manager</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2023</span><ul>
+      <li><a href="https://www.credly.com/badges/0932647e-b01e-47e1-985d-bb2d3496d5f4" target="_blank" rel="noopener">Security and Privacy by Design Foundations</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/4ad0589b-9f75-4187-b870-52dc0b454006" target="_blank" rel="noopener">IBM watsonx Essentials</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/209e5af9-6061-4da9-b4ee-de06b3ac53aa" target="_blank" rel="noopener">Retail Insights and Solutions (Silver)</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/e65a2ac4-1dd1-44e1-a55f-94cb51e020e1" target="_blank" rel="noopener">Earning Advocacy Practitioner</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/0ff59de5-ab0e-40cb-b63d-a098fea68359" target="_blank" rel="noopener">Retail Insights and Solutions (Bronze)</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2022</span><ul>
+      <li><a href="https://www.credly.com/badges/0738b5d0-884a-4c14-bc57-20ef65759161" target="_blank" rel="noopener">Cognitive Practitioner</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/7a8acb29-f7bf-4b0b-b436-7aa31003c33b" target="_blank" rel="noopener">IBM Agile Explorer</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/7a222466-136b-4436-93cc-b70fde233057" target="_blank" rel="noopener">IBM Certified Advocate - Cloud v2</a> <span class="iss">IBM Professional Certification</span></li>
+      <li><a href="https://www.credly.com/badges/5cc05f4d-46f4-4a3e-a867-b261c0657c12" target="_blank" rel="noopener">IBM Garage Foundation</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/264b2c43-a58b-42f0-9d2b-4701989f97d4" target="_blank" rel="noopener">IBM Garage Essentials</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/f179c10a-d069-4124-96d3-b34ae84b0072" target="_blank" rel="noopener">IBM Cloud Essentials</a> <span class="iss">IBM</span></li>
+      <li><a href="https://www.credly.com/badges/ccfcaf57-1621-42a4-a506-5bda4454bc2c" target="_blank" rel="noopener">Cloud Essentials</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2020</span><ul>
+      <li><a href="https://www.credly.com/badges/87215dd5-d1c4-4c1a-a776-5576f4db8a77" target="_blank" rel="noopener">IBM Automation: Compass</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2019</span><ul>
+      <li><a href="https://www.credly.com/badges/2c6cea61-9978-4d8d-8808-fe3ea0f6b556" target="_blank" rel="noopener">IBM Consulting - Core Foundation</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2017</span><ul>
+      <li><a href="https://www.credly.com/badges/3433c7c0-cbd4-49c0-94ce-7acf4135c0d6" target="_blank" rel="noopener">Big Data Foundations - Level 1</a> <span class="iss">IBM</span></li>
+    </ul></div>
+    <div class="byear"><span class="year">2016</span><ul>
+      <li><a href="https://www.credly.com/badges/ce1638b4-ed3f-4cfa-a15a-36cfea6ec2fc" target="_blank" rel="noopener">Enterprise Design Thinking Practitioner</a> <span class="iss">IBM</span></li>
+    </ul></div>
+  </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Proyectos</h2>
+    <p class="sub">Algunos trabajos personales.</p>
+    <div class="grid">
+      <div class="card"><span class="tag">Java · Spring Boot</span><h3>Modernización de un ERP heredado</h3><p>Reconstrucción de un ERP escrito en Clipper como aplicación web en Java 21, Spring Boot 3 y PostgreSQL.</p></div>
+      <div class="card"><span class="tag">React · Node.js</span><h3>Sistema de punto de venta</h3><p>Punto de venta con control de acceso por perfil, inventario, recibos en PDF, panel de ventas e integración con WhatsApp.</p></div>
+      <div class="card"><span class="tag">IA</span><h3>Extracción de pedidos en PDF</h3><p>Aplicación que lee pedidos de compra en PDF, sin formato fijo, y genera archivos listos para integrar al ERP.</p></div>
+      <div class="card"><span class="tag">JavaScript</span><h3>GP Memory</h3><p>Juego educativo de cartas sobre gestión de proyectos, ágil, ITIL e ingeniería de software (en portugués). <a href="https://gpmemory.criarsite.online" target="_blank" rel="noopener">Jugar</a></p></div>
+    </div>
+  </section>
+
+  <section id="curso">
+    <div class="course">
+      <div>
+        <span class="tag">Curso gratis</span>
+        <h2>Fábrica de Contenido con IA (Fábrica de Conteúdo com IA)</h2>
+        <p>Aprende desde cero a montar una fábrica de contenido que elige el tema, escribe el guion, narra con tu voz y programa los videos en las redes. Son 24 clases cortas, abiertas en YouTube, para quien nunca usó inteligencia artificial. El curso está en portugués.</p>
+        <a class="btn" href="https://www.youtube.com/watch?v=q8m-6Fqor6s" target="_blank" rel="noopener">Empezar por la clase 1</a>
+      </div>
+      <ul>
+        <li>24 clases en video y apuntes en PDF, gratis</li>
+        <li>Claude, HeyGen, Buffer, Google Drive e Gmail</li>
+        <li>Del primer tema al video publicado</li>
+        <li>Narración con mi voz recreada por IA</li>
+      </ul>
+    </div>
+    <div class="downloads">
+      <h3 class="downloads-title">Apuntes y materiales para descargar</h3>
+      <p class="sub">Todo gratis, en PDF y en portugués. Descarga los apuntes completos o solo el módulo que estés estudiando.</p>
+      <ul>
+      <li><div><h3>Apuntes completos</h3><p>Los 6 módulos y los materiales extra en un solo archivo</p><span class="meta">PDF · 88 páginas · 1,1 MB</span></div><a href="/materiais/curso-fabrica/apostila-completa.pdf" download>Descargar</a></li>
+      <li><div><h3>Módulo 1 · Fundamentos</h3><p>Qué es la fábrica, herramientas, ética y elección del nicho</p><span class="meta">PDF · 18 páginas · 391 KB</span></div><a href="/materiais/curso-fabrica/apostila-modulo-1-fundamentos.pdf" download>Descargar</a></li>
+      <li><div><h3>Módulo 2 · Cuentas y conexiones</h3><p>Claude, Buffer, Google Drive, Gmail y tu voz en HeyGen</p><span class="meta">PDF · 13 páginas · 344 KB</span></div><a href="/materiais/curso-fabrica/apostila-modulo-2-contas-e-conexoes.pdf" download>Descargar</a></li>
+      <li><div><h3>Módulo 3 · Contenido</h3><p>Guion, temas, títulos, subtítulos e imágenes</p><span class="meta">PDF · 16 páginas · 363 KB</span></div><a href="/materiais/curso-fabrica/apostila-modulo-3-conteudo.pdf" download>Descargar</a></li>
+      <li><div><h3>Módulo 4 · Producción</h3><p>Narración con tu voz, montaje y revisión de los videos</p><span class="meta">PDF · 13 páginas · 345 KB</span></div><a href="/materiais/curso-fabrica/apostila-modulo-4-producao.pdf" download>Descargar</a></li>
+      <li><div><h3>Módulo 5 · Publicación y automatización</h3><p>Buffer, la skill de la fábrica y las tareas programadas</p><span class="meta">PDF · 13 páginas · 328 KB</span></div><a href="/materiais/curso-fabrica/apostila-modulo-5-publicacao-e-automacao.pdf" download>Descargar</a></li>
+      <li><div><h3>Módulo 6 y Bonus · Crecimiento</h3><p>Leer el marcador, ajustar cada semana y el caso de estudio NilsonDJ</p><span class="meta">PDF · 13 páginas · 335 KB</span></div><a href="/materiais/curso-fabrica/apostila-modulo-6-e-bonus-crescimento.pdf" download>Descargar</a></li>
+      <li><div><h3>Lista de 50 temas para empezar</h3><p>Modelos de temas para empezar tu canal</p><span class="meta">PDF · 5 páginas · 121 KB</span></div><a href="/materiais/curso-fabrica/lista-50-temas-de-partida.pdf" download>Descargar</a></li>
+      <li><div><h3>Plantilla de guion para Short</h3><p>Ficha para escribir un guion por video</p><span class="meta">PDF · 2 páginas · 148 KB</span></div><a href="/materiais/curso-fabrica/modelo-de-roteiro-de-short.pdf" download>Descargar</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="find" id="links">
+    <p class="eyebrow">Dónde encontrarme</p>
+    <h2>Mis canales y perfiles</h2>
+    <p class="sub">Elige dónde quieres seguir mi trabajo.</p>
+    <div class="brands">
+      <div class="brand brand-main">
+        <h3>Nilson Baptista de Jesus</h3>
+        <p>Perfiles personales y profesionales</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7.5V5.8c0-.7.5-1.3 1.2-1.3h3.6c.7 0 1.2.6 1.2 1.3v1.7M3 12.5h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>LinkedIn</b><small>nilson-b-jesus</small></span></a></li>
+          <li><a href="https://www.youtube.com/@nilsonbaptistadejesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="txt"><b>YouTube</b><small>@nilsonbaptistadejesus</small></span></a></li>
+          <li><a href="https://facebook.com/nilsonbaptistajesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>nilsonbaptistajesus</small></span></a></li>
+        <li><a href="https://www.instagram.com/nbjsistemas" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>Instagram</b><small>@nbjsistemas</small></span></a></li>
+          <li><a href="https://www.tiktok.com/@nilsonbaptistadejesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 17.5V5.5l9-2v11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="14.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>TikTok</b><small>@nilsonbaptistadejesus</small></span></a></li>
+          <li><a href="https://www.credly.com/users/nilson-baptista-de-jesus" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.6 14l-1.6 7 5-2.6 5 2.6-1.6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span class="txt"><b>Credly</b><small>certificados e insignias</small></span></a></li>
+        </ul>
+      </div>
+      <div class="brand">
+        <div class="brand-head"><img class="brand-logo" src="/materiais/logo-na-ponta-do-lapis.png" alt="Logotipo de Na Ponta do Lápis" width="64" height="64"><div><span class="tag">Trabajo voluntario</span>
+        <h3>Na Ponta do Lápis</h3></div></div>
+        <p>Mantengo sus redes como voluntario · matemáticas para adultos</p>
+        <ul>
+          <li><a href="https://www.youtube.com/@napontadolapis_oficial" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="txt"><b>YouTube</b><small>@napontadolapis_oficial</small></span></a></li>
+          <li><a href="https://www.facebook.com/NaPontadoLapisoficial" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>NaPontadoLapisoficial</small></span></a></li>
+          <li><a href="https://www.instagram.com/napontadolapis.matematica" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="txt"><b>Instagram</b><small>@napontadolapis.matematica</small></span></a></li>
+        </ul>
+      </div>
+      <div class="brand" hidden>
+        <h3>Nilsondj</h3>
+        <p>Reflexiones y contenido con IA</p>
+        <ul>
+          <li><a href="https://www.facebook.com/profile.php?id=61597626599199" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 14c2.2.2 3.8 1.6 4.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="txt"><b>Facebook</b><small>Nilsondj</small></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact" id="contato">
+    <h2>¿Conversamos?</h2>
+    <p class="sub">Invitaciones para charlas, clases, proyectos o solo una buena conversación sobre tecnología.</p>
+    <a class="btn" href="mailto:nbjsistemas@gmail.com">nbjsistemas@gmail.com</a>
+  </div>
+</div>
+<footer>© <span id="y"></span> Nilson Baptista de Jesus · Jundiaí, SP, Brasil · <a href="https://www.linkedin.com/in/nilson-b-jesus" target="_blank" rel="noopener">LinkedIn</a><span id="visitas" hidden> · <b></b> <i style="font-style:normal">visitas</i></span></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>
+/* Contador de visitantes (abacus.jasoncameron.dev, gratuito e sem conta). Conta uma visita por sessão do navegador. */
+(function(){
+  var el=document.getElementById('visitas'); if(!el||!window.fetch) return;
+  var url='https://abacus.jasoncameron.dev/', ns='nilsondj-sites', key='nilsonbdejesus.com.br', flag='visita-contada-'+key, seen=false;
+  try{seen=sessionStorage.getItem(flag)==='1';}catch(e){}
+  fetch(url+(seen?'get/':'hit/')+ns+'/'+key).then(function(r){if(!r.ok) throw r.status; return r.json();}).then(function(d){
+    if(typeof d.value!=='number') return;
+    try{sessionStorage.setItem(flag,'1');}catch(e){}
+    el.querySelector('b').textContent=d.value.toLocaleString('es-ES');
+    el.querySelector('i').textContent=d.value===1?'visita':'visitas';
+    el.hidden=false;
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
