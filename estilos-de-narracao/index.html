@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estilos de narração · Nilson Baptista de Jesus</title>
+<meta name="description" content="Catálogo dos estilos de narração, com um exemplo de cada um para ouvir.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{--paper:#f6f1e8;--ink:#1d1a16;--muted:#6b6257;--line:#ddd3c3;--accent:#b4502b;--card:#fffdf8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px}
+  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 22px;padding:26px 0}
+  .mark{font-family:Georgia,"Times New Roman",serif;font-size:20px;letter-spacing:.5px;text-decoration:none;color:var(--ink)}
+  .mark b{color:var(--accent);font-weight:normal}
+  .back{font-size:15px}
+  main{padding:44px 0 72px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:clamp(34px,6vw,48px);line-height:1.1}
+  .sub{color:var(--muted);margin:12px 0 36px}
+  .estilos{display:grid;gap:20px}
+  .estilo,.vazio{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .estilo h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:26px;line-height:1.2;margin-bottom:6px}
+  .estilo audio{display:block;width:100%;margin:18px 0 12px}
+  .estilo .origem{font-size:15px;color:var(--muted)}
+  .estilos:has(.estilo) + .vazio{display:none}
+  footer{padding:30px 0;font-size:14px;color:var(--muted);text-align:center;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="mark" href="/">Nilson <b>B. de Jesus</b></a>
+    <a class="back" href="/">Voltar ao site</a>
+  </header>
+  <main>
+    <h1>Estilos de narração</h1>
+    <p class="sub">Ouça o exemplo para lembrar de cada estilo antes de escolher. A voz é a do Nilson, recriada por inteligência artificial.</p>
+
+    <div class="estilos">
+      <!-- Para incluir um estilo, ponha o áudio nesta pasta e copie este bloco para fora do comentário.
+      <article class="estilo" id="nome-do-estilo">
+        <h2>Nome do estilo</h2>
+        <p>Como é a narração, em uma ou duas frases.</p>
+        <audio controls preload="none" src="nome-do-estilo.mp3" aria-label="Exemplo do estilo Nome do estilo"></audio>
+        <p class="origem">Do vídeo “Título”. <a href="LINK-DO-VIDEO" target="_blank" rel="noopener">Ver o vídeo</a></p>
+      </article>
+      -->
+      <article class="estilo" id="contador-de-historias">
+        <h2>Contador de histórias</h2>
+        <p>A voz conta a história com calma, em frases curtas e simples, sem imitar os personagens. No final, lê o versículo e diz a referência.</p>
+        <audio controls preload="none" src="contador-de-historias.mp3" aria-label="Exemplo do estilo Contador de histórias"></audio>
+        <p class="origem">Do vídeo “O guarda-chuva”. <a href="o-guarda-chuva.mp4" target="_blank" rel="noopener">Ver o vídeo</a></p>
+      </article>
+    </div>
+    <p class="vazio">Ainda não há estilos aprovados. O primeiro aparece aqui assim que for aprovado e ganhar um nome.</p>
+  </main>
+</div>
+<footer>Nilson Baptista de Jesus · Jundiaí, SP</footer>
+</body>
+</html>
